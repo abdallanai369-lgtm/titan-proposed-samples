@@ -1,17 +1,24 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Proposed sample: Iron Roots Salon</title>
-<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;color:#222;line-height:1.5}
-.bar{background:#111;color:#fff;padding:10px 16px;font-size:14px;text-align:center}
-header{background:#7a3b5e;color:#fff;padding:56px 20px;text-align:center}h1{margin:0 0 8px;font-size:clamp(28px,6vw,44px)}
-header p{margin:0 auto 20px;max-width:560px;font-size:18px}.btn{display:inline-block;background:#fff;color:#111;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
-main{max-width:860px;margin:auto;padding:32px 20px}h2{margin-top:32px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{border:1px solid #ddd;border-radius:10px;padding:16px}.card b{display:block;margin-bottom:4px}
-.note{background:#fff7e0;border:1px solid #f0d78a;border-radius:8px;padding:12px;font-size:14px;margin:20px 0}
-form{display:grid;gap:10px;max-width:420px}input,select,textarea{padding:10px;border:1px solid #bbb;border-radius:6px;font:inherit}button{background:#7a3b5e;color:#fff;border:0;padding:12px;border-radius:8px;font:inherit;font-weight:600}
-footer{padding:24px;text-align:center;font-size:13px;color:#555;border-top:1px solid #eee}</style></head><body>
+<style>:root{--c:#a8467f;--d:#5a2447}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;color:#1f2430;background:#fff}
+.bar{background:#111;color:#fff;padding:9px 14px;font-size:13px;text-align:center}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:auto;padding:14px 20px}nav b{font-size:19px;color:var(--d)}nav a.b{background:var(--c);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600}
+.hero{background:linear-gradient(135deg,var(--d),var(--c));color:#fff;padding:64px 20px;text-align:center}.hero h1{margin:0 0 10px;font-size:clamp(30px,6vw,48px);line-height:1.15}.hero p{max-width:560px;margin:0 auto 24px;font-size:18px;opacity:.95}
+.btn{display:inline-block;margin:4px;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600}.p{background:#fff;color:var(--d)}.s{border:2px solid #fff;color:#fff}
+.w{max-width:1000px;margin:auto;padding:0 20px}.note{background:#fff7e0;border:1px solid #f0d78a;border-radius:10px;padding:14px 16px;font-size:14px;margin:28px 0}
+h2{font-size:26px;margin:44px 0 6px;color:var(--d)}.sub{color:#5b6270;margin:0 0 18px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{border:1px solid #e3e6ec;border-radius:14px;padding:20px;box-shadow:0 2px 8px #0000000a}.card i{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--c);color:#fff;font-style:normal;font-weight:700;margin-bottom:10px}.card b{display:block;margin-bottom:4px}.card span{color:#6a7180;font-size:14px}
+.ph{aspect-ratio:4/3;border-radius:12px;background:repeating-linear-gradient(45deg,#eef0f4,#eef0f4 12px,#e6e9ef 12px,#e6e9ef 24px);display:grid;place-items:center;color:#7a8190;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}.steps div{counter-increment:s;background:#f6f7fa;border-radius:12px;padding:16px}.steps div:before{content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--d);color:#fff;font-size:13px;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;max-width:460px}td{padding:8px 0;border-bottom:1px solid #e8eaf0;color:#5b6270}
+form{display:grid;gap:10px;max-width:440px}input,select,textarea{padding:12px;border:1px solid #c9cdd6;border-radius:10px;font:inherit}button{background:var(--c);color:#fff;border:0;padding:13px;border-radius:10px;font:inherit;font-weight:600}
+footer{margin-top:56px;padding:26px 20px;text-align:center;font-size:13px;color:#5b6270;background:#f6f7fa}</style></head><body>
 <div class="bar">PROPOSED SAMPLE made by TITAN Digital. This is NOT the official website of Iron Roots Salon. All details are placeholders.</div>
-<header><h1>Iron Roots Salon</h1><p>Hair and beauty. (Sample tagline)</p><a class="btn" href="#book">Book a visit</a></header><main>
-<div class="note">Their site says it is coming soon, so clients cannot see services or request a booking. This sample shows services and a booking request form.</div>
-<h2>Services (sample list, no real prices)</h2><div class="g"><div class="card"><b>Cut and style</b>[Details and price to be added]</div><div class="card"><b>Colour</b>[Details and price to be added]</div><div class="card"><b>Treatments</b>[Details and price to be added]</div></div>
-<h2>Hours and location</h2><p>[Hours to be confirmed by the owner]<br>[Address to be confirmed by the owner]<br>[Phone to be confirmed by the owner]</p>
-<h2 id="book">Request a booking</h2><form onsubmit="event.preventDefault();alert('Sample only. Nothing was sent.')"><input placeholder="Your name"><input placeholder="Phone"><select><option>Service</option><option>Cut and style</option><option>Colour</option><option>Treatment</option></select><input placeholder="Preferred day"><textarea rows="3" placeholder="Message"></textarea><button>Book a visit</button></form></main>
-<footer>Sample design by TITAN Digital (Abdullah). Mobile-friendly, loads fast, easy for the owner to update. Not affiliated with Iron Roots Salon.</footer></body></html>
+<nav><b>Iron Roots Salon</b><a class="b" href="#book">Book a visit</a></nav>
+<section class="hero"><h1>Iron Roots Salon</h1><p>Hair and beauty, by appointment.</p><a class="btn p" href="#book">Book a visit</a><a class="btn s" href="#what">See services</a></section>
+<div class="w"><div class="note"><b>Why this sample:</b> Their site says it is coming soon, so clients cannot see services or request a booking. This sample shows how one clear page could fix that.</div>
+<h2 id="what">Services</h2><p class="sub">Sample categories only. The owner adds the real list.</p><div class="g"><div class="card"><i>1</i><b>Cut and style</b><span>[Details to be added]</span></div><div class="card"><i>2</i><b>Colour</b><span>[Details to be added]</span></div><div class="card"><i>3</i><b>Treatments</b><span>[Details to be added]</span></div></div>
+<h2>Photos</h2><p class="sub">The owner's own photos go here.</p><div class="g"><div class="ph">Photo placeholder</div><div class="ph">Photo placeholder</div><div class="ph">Photo placeholder</div></div>
+<h2>How it works</h2><div class="steps"><div>Choose a service</div><div>Send a booking request</div><div>The salon confirms your slot</div></div>
+<h2>Hours and contact</h2><table><tr><td>Hours</td><td>[to be confirmed by the owner]</td></tr><tr><td>Address</td><td>[to be confirmed by the owner]</td></tr><tr><td>Phone</td><td>[to be confirmed by the owner]</td></tr></table>
+<h2 id="book">Booking request</h2><form onsubmit="event.preventDefault();alert('Sample only. Nothing was sent.')"><input placeholder="Your name"><input placeholder="Phone"><select><option>Service</option><option>Cut and style</option><option>Colour</option><option>Treatment</option></select><input placeholder="Preferred day"><textarea rows="3" placeholder="Message"></textarea><button>Book a visit</button></form></div>
+<footer>Sample design by TITAN Digital. Fast, mobile-friendly, easy for the owner to update. Not affiliated with Iron Roots Salon.</footer></body></html>
